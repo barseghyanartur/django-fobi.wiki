@@ -1,5 +1,5 @@
 # Demo site
-[Demo site](http://django-fobi.herokuapp.com) is hosten on Heroku.
+[Demo site](http://django-fobi.herokuapp.com) is hosted on Heroku.
 
 # Versions
 ## Python
