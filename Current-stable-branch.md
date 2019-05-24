@@ -1,1 +1,0 @@
-The current stable branch is [v0.13.x](https://github.com/barseghyanartur/django-fobi/tree/v0.13.x).
