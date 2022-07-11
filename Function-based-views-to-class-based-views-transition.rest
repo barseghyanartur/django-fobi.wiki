@@ -27,17 +27,17 @@ Edit views
 +----------------------------------------+-----------------------------------+-----------------------------------+
 | fobi.add_form_handler_entry            | add_form_handler_entry            | AddFormHandlerEntryView           |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.edit_form_handler_entry           | edit_form_handler_entry           | # TODO                            |
+| fobi.edit_form_handler_entry           | edit_form_handler_entry           | EditFormHandlerEntryView          |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.delete_form_handler_entry         | delete_form_handler_entry         | # TODO                            |
+| fobi.delete_form_handler_entry         | delete_form_handler_entry         | DeleteFormHandlerEntryView        |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.create_form_wizard_entry          | create_form_wizard_entry          | CreateFormWizardEntryView         |
+| fobi.create_form_wizard_entry          | create_form_wizard_entry          | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.edit_form_wizard_entry            | edit_form_wizard_entry            | EditFormWizardEntryView           |
+| fobi.edit_form_wizard_entry            | edit_form_wizard_entry            | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
 | fobi.delete_form_wizard_entry          | delete_form_wizard_entry          | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.add_form_wizard_form_entry        | add_form_wizard_form_entry        | AddFormWizardFormEntryView        |
+| fobi.add_form_wizard_form_entry        | add_form_wizard_form_entry        | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
 | fobi.delete_form_wizard_form_entry     | delete_form_wizard_form_entry     | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
@@ -51,9 +51,9 @@ Edit views
 +----------------------------------------+-----------------------------------+-----------------------------------+
 | fobi.import_form_wizard_entry          | import_form_wizard_entry          | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.dashboard                         | dashboard                         | FormDashboardView                 |
+| fobi.dashboard                         | dashboard                         | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.form_wizards_dashboard            | form_wizards_dashboard            | FormWizardDashboardView           |
+| fobi.form_wizards_dashboard            | form_wizards_dashboard            | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
 
 
@@ -63,11 +63,9 @@ View views
 +----------------------------------------+-----------------------------------+-----------------------------------+
 | Name                                   | From                              | To                                |
 +========================================+===================================+===================================+
-| fobi.form_entry_submitted              + form_entry_submitted              + # TODO                            |
+| fobi.form_entry_submitted              + form_entry_submitted              + ViewFormEntrySubmittedView        |
 +----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.view_form_entry                   | view_form_entry                   | # TODO                            |
-+----------------------------------------+-----------------------------------+-----------------------------------+
-| fobi.form_entry_submitted              | form_entry_submitted              | # TODO                            |
+| fobi.view_form_entry                   | view_form_entry                   | ViewFormEntryView                 |
 +----------------------------------------+-----------------------------------+-----------------------------------+
 | fobi.form_wizard_entry_submitted       | form_wizard_entry_submitted       | # TODO                            |
 +----------------------------------------+-----------------------------------+-----------------------------------+
